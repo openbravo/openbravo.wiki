@@ -7,11 +7,11 @@ The current version of Openbravo is 3.0PR24Q4.
 
 Featured Resources:
 
-[Openbravo Commerce Release Notes](https://github.com/openbravo/openbravo/wiki/Retail_Release_Notes.html)
-[Openbravo Web POS Configuration Guide](https://github.com/openbravo/openbravo/wiki/Retail_Configuration_Guide.html)
-[Openbravo Web POS User Guide](https://github.com/openbravo/openbravo/wiki/Retail_Web_POS_User_Guide.html)
-[Openbravo Installation Instructions](https://github.com/openbravo/openbravo/wiki/Installation.html)
-[Openbravo Activation](https://github.com/openbravo/openbravo/wiki/Instance_Activation.html)
+> [Openbravo Commerce Release Notes](https://github.com/openbravo/openbravo/wiki/Retail_Release_Notes.html)
+> [Openbravo Web POS Configuration Guide](https://github.com/openbravo/openbravo/wiki/Retail_Configuration_Guide.html)
+> [Openbravo Web POS User Guide](https://github.com/openbravo/openbravo/wiki/Retail_Web_POS_User_Guide.html)
+> [Openbravo Installation Instructions](https://github.com/openbravo/openbravo/wiki/Installation.html)
+> [Openbravo Activation](https://github.com/openbravo/openbravo/wiki/Instance_Activation.html)
 
 
 Documentation.gif Documentation
